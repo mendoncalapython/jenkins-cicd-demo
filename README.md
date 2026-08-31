@@ -1,3 +1,4 @@
+Hello world
 This project demonstrates a simple CI/CD deployment using:
 
 GitHub
